@@ -74,5 +74,3 @@ Instructions for running all services together on your local machine.
 ### Documentation Pages
 
 - **[Docker Compose Setup](Docker-Compose-Setup)** - Running all services (API + Worker + MySQL) locally
-- **[Environment Variables](Local-Environment-Variables)** - Configuring .env files for local development
-- **[Testing the Full Flow](Testing-Full-Flow)** - End-to-end testing guide

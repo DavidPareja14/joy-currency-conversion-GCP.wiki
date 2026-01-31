@@ -77,4 +77,4 @@ Instructions for running all services together on your local machine.
 
 ## 5. Explanatory video
 
-* https://1drv.ms/v/c/33f048638630a486/IQAgsl8vnLBfSJbMH6rwcnjYAb5wBiCjOOaG8JhdCh3JkA0?e=dLf4n2
+* https://1drv.ms/v/c/33f048638630a486/IQAgsl8vnLBfSJbMH6rwcnjYARcMaGW1TqaLq7gQjpw-Ajg?e=mbLe44

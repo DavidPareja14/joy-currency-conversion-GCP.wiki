@@ -74,3 +74,7 @@ Instructions for running all services together on your local machine.
 ### Documentation Pages
 
 - **[Docker Compose Setup](Docker-Compose-Setup)** - Running all services (API + Worker + MySQL) locally
+
+## 5. Explanatory video
+
+* https://1drv.ms/v/c/33f048638630a486/IQAgsl8vnLBfSJbMH6rwcnjYAb5wBiCjOOaG8JhdCh3JkA0?e=dLf4n2
